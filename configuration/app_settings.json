@@ -1,0 +1,10 @@
+{
+  "database": {
+    "file_name": "up_mood.db",
+    "user_logs_table": "users_logs"
+  },
+  "environment": {
+    "api_token": "API_TOKEN",
+    "endpoint_id": "ENDPOINT_ID"
+  }
+}
